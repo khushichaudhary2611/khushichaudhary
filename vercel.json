@@ -1,0 +1,9 @@
+{
+  "name": "khushichaudhary",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
